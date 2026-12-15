@@ -1,0 +1,467 @@
+{
+ "characters": [
+  {
+   "id": "lotus_lady",
+   "name": "Lotus Lady",
+   "file": "assets/lotus_lady.glb",
+   "move": "lotus_lady",
+   "accent": "#ff8fc4",
+   "appendages": [
+    {
+     "y": [
+      0.84,
+      1.0
+     ],
+     "x": [
+      -0.35,
+      0.35
+     ],
+     "amp": 0.022,
+     "freq": 2.6
+    },
+    {
+     "y": [
+      0.32,
+      0.6
+     ],
+     "x": [
+      -0.45,
+      -0.18
+     ],
+     "amp": 0.03,
+     "freq": 2.2
+    },
+    {
+     "y": [
+      0.55,
+      0.95
+     ],
+     "x": [
+      0.2,
+      0.46
+     ],
+     "amp": 0.026,
+     "freq": 3.0
+    }
+   ],
+   "idle": {
+    "breath": {
+     "amp": 0.022,
+     "rate": 1.7
+    },
+    "sway": {
+     "amp": 0.03,
+     "rate": 0.5
+    },
+    "turn": {
+     "amp": 0.08,
+     "rate": 0.33
+    },
+    "bob": {
+     "amp": 0.006
+    },
+    "fidgetEvery": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "watermelon_brute",
+   "name": "Watermelon Brute",
+   "file": "assets/watermelon_brute.glb",
+   "move": "watermelon_brute",
+   "accent": "#7bd36b",
+   "appendages": [
+    {
+     "y": [
+      0.74,
+      1.0
+     ],
+     "x": [
+      -0.35,
+      0.45
+     ],
+     "amp": 0.055,
+     "freq": 2.6
+    },
+    {
+     "y": [
+      0.05,
+      0.55
+     ],
+     "x": [
+      -0.95,
+      -0.35
+     ],
+     "amp": 0.014,
+     "freq": 1.8
+    },
+    {
+     "y": [
+      0.25,
+      0.6
+     ],
+     "x": [
+      0.35,
+      0.95
+     ],
+     "amp": 0.018,
+     "freq": 2.1
+    }
+   ],
+   "idle": {
+    "breath": {
+     "amp": 0.038,
+     "rate": 1.25
+    },
+    "sway": {
+     "amp": 0.028,
+     "rate": 0.42
+    },
+    "turn": {
+     "amp": 0.05,
+     "rate": 0.3
+    },
+    "bob": {
+     "amp": 0.006
+    },
+    "fidgetEvery": [
+     3,
+     7
+    ],
+    "notes": "Heavy brute: slow deep breathing (rate 1.25 rad/s ~ 5 s cycle, amp 0.038), slow weight sway and yaw turn. Appendage 1 = yellow flower vine on top of head (soft sway). Appendage 2 = big spiked mace on screen-left (slow heavy jiggle). Appendage 3 = free arm/hand on screen-right. Fidgets less often than the lighter characters."
+   }
+  },
+  {
+   "id": "sunflower_suit",
+   "name": "Sunflower in Suit",
+   "file": "assets/sunflower_suit.glb",
+   "move": "sunflower_suit",
+   "accent": "#ffd23f",
+   "appendages": [
+    {
+     "y": [
+      0.68,
+      1
+     ],
+     "x": [
+      -0.5,
+      0.5
+     ],
+     "amp": 0.04,
+     "freq": 3
+    },
+    {
+     "y": [
+      0.35,
+      0.75
+     ],
+     "x": [
+      0.2,
+      0.9
+     ],
+     "amp": 0.02,
+     "freq": 2.6
+    }
+   ]
+  },
+  {
+   "id": "sunflower_goggles",
+   "name": "Sunflower Mage",
+   "file": "assets/sunflower_goggles.glb",
+   "move": "sunflower_goggles",
+   "accent": "#ffb703",
+   "appendages": [
+    {
+     "y": [
+      0.68,
+      0.9
+     ],
+     "x": [
+      -0.05,
+      0.4
+     ],
+     "amp": 0.035,
+     "freq": 3.2
+    },
+    {
+     "y": [
+      0.76,
+      1
+     ],
+     "x": [
+      -0.45,
+      -0.12
+     ],
+     "amp": 0.035,
+     "freq": 2.5
+    }
+   ]
+  },
+  {
+   "id": "ginger_root",
+   "name": "Ginger Root",
+   "file": "assets/ginger_root.glb",
+   "move": "ginger_root",
+   "accent": "#f4c542",
+   "appendages": [
+    {
+     "y": [
+      0.8,
+      1.0
+     ],
+     "x": [
+      0.05,
+      0.55
+     ],
+     "amp": 0.03,
+     "freq": 2.8
+    },
+    {
+     "y": [
+      0.25,
+      0.8
+     ],
+     "x": [
+      -0.6,
+      -0.22
+     ],
+     "amp": 0.022,
+     "freq": 2.3
+    },
+    {
+     "y": [
+      0.28,
+      0.62
+     ],
+     "x": [
+      0.3,
+      0.6
+     ],
+     "amp": 0.016,
+     "freq": 2.6
+    }
+   ],
+   "idle": {
+    "breath": {
+     "amp": 0.028,
+     "rate": 1.8
+    },
+    "sway": {
+     "amp": 0.04,
+     "rate": 0.6
+    },
+    "turn": {
+     "amp": 0.08,
+     "rate": 0.36
+    },
+    "bob": {
+     "amp": 0.008
+    },
+    "fidgetEvery": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "red_ninja",
+   "name": "Red Ninja",
+   "file": "assets/red_ninja.glb",
+   "move": "red_ninja",
+   "accent": "#ff4d4d",
+   "appendages": [
+    {
+     "y": [
+      0.5,
+      0.95
+     ],
+     "x": [
+      -0.9,
+      0.9
+     ],
+     "amp": 0.03,
+     "freq": 3.6
+    }
+   ]
+  },
+  {
+   "id": "cactus_sunglasses",
+   "name": "Cool Cactus",
+   "file": "assets/cactus_sunglasses.glb",
+   "move": "cactus_sunglasses",
+   "accent": "#b58cff",
+   "appendages": [
+    {
+     "y": [
+      0.82,
+      1
+     ],
+     "x": [
+      -0.4,
+      0.4
+     ],
+     "amp": 0.035,
+     "freq": 3
+    },
+    {
+     "y": [
+      0.35,
+      0.7
+     ],
+     "x": [
+      -0.9,
+      -0.25
+     ],
+     "amp": 0.02,
+     "freq": 2.4
+    },
+    {
+     "y": [
+      0.35,
+      0.7
+     ],
+     "x": [
+      0.25,
+      0.9
+     ],
+     "amp": 0.02,
+     "freq": 2.7
+    }
+   ]
+  },
+  {
+   "id": "mangosteen",
+   "name": "Mangosteen",
+   "file": "assets/mangosteen.glb",
+   "move": "mangosteen",
+   "accent": "#d6336c",
+   "appendages": [
+    {
+     "y": [
+      0.8,
+      1.0
+     ],
+     "x": [
+      -0.4,
+      0.4
+     ],
+     "amp": 0.04,
+     "freq": 3.2
+    },
+    {
+     "y": [
+      0.3,
+      0.62
+     ],
+     "x": [
+      -0.9,
+      -0.2
+     ],
+     "amp": 0.018,
+     "freq": 2.5
+    },
+    {
+     "y": [
+      0.25,
+      0.55
+     ],
+     "x": [
+      0.15,
+      0.6
+     ],
+     "amp": 0.015,
+     "freq": 2.2
+    }
+   ],
+   "idle": {
+    "breath": {
+     "amp": 0.03,
+     "rate": 1.6
+    },
+    "sway": {
+     "amp": 0.03,
+     "rate": 0.5
+    },
+    "turn": {
+     "amp": 0.06,
+     "rate": 0.35
+    },
+    "bob": {
+     "amp": 0.006
+    },
+    "fidgetEvery": [
+     2.5,
+     6
+    ]
+   }
+  },
+  {
+   "id": "bokchoy_spearman",
+   "name": "Bok Choy Spearman",
+   "file": "assets/bokchoy_spearman.glb",
+   "move": "bokchoy_spearman",
+   "accent": "#9be564",
+   "appendages": [
+    {
+     "y": [
+      0.74,
+      1.0
+     ],
+     "x": [
+      -0.45,
+      0.45
+     ],
+     "amp": 0.035,
+     "freq": 3.2
+    },
+    {
+     "y": [
+      0.08,
+      0.85
+     ],
+     "x": [
+      -0.6,
+      -0.2
+     ],
+     "amp": 0.02,
+     "freq": 2.4
+    },
+    {
+     "y": [
+      0.25,
+      0.6
+     ],
+     "x": [
+      0.2,
+      0.55
+     ],
+     "amp": 0.014,
+     "freq": 2.0
+    }
+   ],
+   "idle": {
+    "breath": {
+     "amp": 0.028,
+     "rate": 1.8
+    },
+    "sway": {
+     "amp": 0.03,
+     "rate": 0.5
+    },
+    "turn": {
+     "amp": 0.06,
+     "rate": 0.35
+    },
+    "bob": {
+     "amp": 0.006
+    },
+    "fidgetEvery": [
+     2.5,
+     6
+    ]
+   }
+  }
+ ]
+}
